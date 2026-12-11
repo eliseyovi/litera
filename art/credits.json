@@ -1,0 +1,92 @@
+[
+  {
+    "file": "dostoevsky.webp",
+    "title": "Портрет Ф. М. Достоевского",
+    "artist": "Василий Перов",
+    "date": "1872",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "pushkin.webp",
+    "title": "Портрет А. С. Пушкина",
+    "artist": "Орест Кипренский",
+    "date": "1827",
+    "source": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "tolstoy.webp",
+    "title": "Портрет Л. Н. Толстого",
+    "artist": "Илья Репин",
+    "date": "1887",
+    "source": "https://commons.wikimedia.org/wiki/File:Ilya_Efimovich_Repin_%281844-1930%29_-_Portrait_of_Leo_Tolstoy_%281887%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "chronicle.webp",
+    "title": "Радзивилловская летопись, лист рукописи",
+    "artist": "Неизвестный мастер",
+    "date": "XV век",
+    "source": "https://commons.wikimedia.org/wiki/File:Radzivill_chronicle_100.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "landscape.webp",
+    "title": "Владимирка",
+    "artist": "Исаак Левитан",
+    "date": "1892",
+    "source": "https://commons.wikimedia.org/wiki/File:Vladimirka_%28Levitan%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "manuscript.webp",
+    "title": "Пушкин и Онегин на набережной Невы",
+    "artist": "Александр Пушкин",
+    "date": "XIX век",
+    "source": "https://commons.wikimedia.org/wiki/File:Pushkin%26onegin.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "lermontov.webp",
+    "title": "Портрет М. Ю. Лермонтова",
+    "artist": "Пётр Заболотский",
+    "date": "1840",
+    "source": "https://commons.wikimedia.org/wiki/File:Mikhail_Lermontov%2C_1840.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "gogol.webp",
+    "title": "Портрет Н. В. Гоголя",
+    "artist": "Фёдор Моллер",
+    "date": "1840-е",
+    "source": "https://commons.wikimedia.org/wiki/File:N.Gogol_by_F.Moller_%281840s%2C_GIM%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "chekhov.webp",
+    "title": "Антон Чехов в Ялте",
+    "artist": "Неизвестный фотограф",
+    "date": "1900",
+    "source": "https://commons.wikimedia.org/wiki/File:Anton_Chekhov_with_bow-tie_sepia_image.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "tolstoy-photo.webp",
+    "title": "Лев Толстой в Ясной Поляне",
+    "artist": "Сергей Прокудин-Горский",
+    "date": "1908",
+    "source": "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+]
