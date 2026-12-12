@@ -88,5 +88,392 @@
     "source": "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg",
     "license": "Общественное достояние",
     "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "monomakh.webp",
+    "title": "Владимир Мономах",
+    "artist": "Неизвестный мастер",
+    "date": "1672",
+    "source": "https://commons.wikimedia.org/wiki/File:Vladimir_monomakh.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "avvakum.webp",
+    "title": "Протопоп Аввакум",
+    "artist": "Brivenaachen, икона",
+    "date": "2008",
+    "source": "https://commons.wikimedia.org/wiki/File:Avvakum.jpg",
+    "license": "CC BY-SA 4.0",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "lomonosov.webp",
+    "title": "Михаил Ломоносов",
+    "artist": "Леонтий Миропольский",
+    "date": "1787",
+    "source": "https://commons.wikimedia.org/wiki/File:M.V._Lomonosov_by_L.Miropolskiy_after_G.C.Prenner_%281787%2C_RAN%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "derzhavin.webp",
+    "title": "Гавриил Державин",
+    "artist": "Владимир Боровиковский",
+    "date": "1811",
+    "source": "https://commons.wikimedia.org/wiki/File:Derzhavin_by_Borovikovsky_%281811%2C_Pushkin_museum%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "fonvizin.webp",
+    "title": "Денис Фонвизин",
+    "artist": "Арман-Шарль Карафф",
+    "date": "ок. 1785",
+    "source": "https://commons.wikimedia.org/wiki/File:Armand-Charles_Caraffe%2C_Denis_Fonvizin%2C_c._1784%E2%80%931785%2C_Pushkin_House_%D0%96-95%3B_from_goskatalog.ru.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "karamzin.webp",
+    "title": "Николай Карамзин",
+    "artist": "Василий Тропинин",
+    "date": "1818",
+    "source": "https://commons.wikimedia.org/wiki/File:Karamzin_by_Tropinin_%281818%2C_Tretyakov_gallery%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "turgenev.webp",
+    "title": "Иван Тургенев",
+    "artist": "Илья Репин",
+    "date": "1874",
+    "source": "https://commons.wikimedia.org/wiki/File:Turgenev_by_Repin.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "goncharov.webp",
+    "title": "Иван Гончаров",
+    "artist": "Кирилл Горбунов",
+    "date": "1847",
+    "source": "https://commons.wikimedia.org/wiki/File:Goncharov_Ivan_Aleksandrovich-1.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "nekrasov.webp",
+    "title": "Николай Некрасов",
+    "artist": "Николай Ге",
+    "date": "1872",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikolay_Nekrasov_by_Ge.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "ostrovsky.webp",
+    "title": "Александр Островский",
+    "artist": "Василий Перов",
+    "date": "1871",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%BE%D0%B2_%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "tyutchev.webp",
+    "title": "Фёдор Тютчев",
+    "artist": "Степан Александровский",
+    "date": "1876",
+    "source": "https://commons.wikimedia.org/wiki/File:Stepan_Alexandrovsky_after_Andrey_Denyer%2C_Fyodor_Tyutchev%2C_1876%2C_Tretyakov_Gallery_686.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "fet.webp",
+    "title": "Афанасий Фет",
+    "artist": "Илья Репин",
+    "date": "1882",
+    "source": "https://commons.wikimedia.org/wiki/File:Fet_by_Repin.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "saltykov.webp",
+    "title": "Михаил Салтыков-Щедрин",
+    "artist": "Иван Крамской",
+    "date": "1879",
+    "source": "https://commons.wikimedia.org/wiki/File:Kramskoj_-_saltykov-schedrin.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "leskov.webp",
+    "title": "Николай Лесков",
+    "artist": "Валентин Серов",
+    "date": "1894",
+    "source": "https://commons.wikimedia.org/wiki/File:Serov_Leskov.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "bunin.webp",
+    "title": "Иван Бунин",
+    "artist": "Неизвестный фотограф, mos.ru",
+    "date": "1928",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B2%D0%B0%D0%BD_%D0%91%D1%83%D0%BD%D0%B8%D0%BD_%281928%29.jpg",
+    "license": "CC BY 4.0",
+    "rightsUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "file": "gorky.webp",
+    "title": "Максим Горький",
+    "artist": "Герман Мишкин",
+    "date": "ок. 1906",
+    "source": "https://commons.wikimedia.org/wiki/File:Maxim_Gorky_LOC_Restored_edit1.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "kuprin.webp",
+    "title": "Александр Куприн",
+    "artist": "«Вокруг света»",
+    "date": "1910-е",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuprin.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "blok.webp",
+    "title": "Александр Блок",
+    "artist": "Неизвестный фотограф",
+    "date": "1903",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Blok.jpeg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "yesenin.webp",
+    "title": "Сергей Есенин",
+    "artist": "Неизвестный фотограф",
+    "date": "ок. 1922",
+    "source": "https://commons.wikimedia.org/wiki/File:Esenin_Moscow_1922.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "mayakovsky.webp",
+    "title": "Владимир Маяковский",
+    "artist": "Неизвестный фотограф",
+    "date": "1918",
+    "source": "https://commons.wikimedia.org/wiki/File:Mayakovsky_1918.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "akhmatova.webp",
+    "title": "Анна Ахматова",
+    "artist": "Павел Лукницкий",
+    "date": "1926–1928",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%BD%D0%B0_%D0%90%D1%85%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0_%28cropped%29.png",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "tsvetaeva.webp",
+    "title": "Марина Цветаева",
+    "artist": "Пётр Шумов",
+    "date": "1925",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0_%281925%29_%28cropped%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "mandelstam.webp",
+    "title": "Осип Мандельштам",
+    "artist": "Неизвестный фотограф",
+    "date": "1930–1935",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandelshtam17.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "bulgakov.webp",
+    "title": "Михаил Булгаков",
+    "artist": "Моисей Наппельбаум",
+    "date": "1928",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB-%D0%91%D1%83%D0%BB%D0%B3%D0%B0%D0%BA%D0%BE%D0%B2.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "sholokhov.webp",
+    "title": "Михаил Шолохов",
+    "artist": "Неизвестный фотограф",
+    "date": "1960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mikhail_Sholokhov_1960.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "pasternak.webp",
+    "title": "Борис Пастернак",
+    "artist": "Владимир Савостьянов, ТАСС",
+    "date": "1958",
+    "source": "https://commons.wikimedia.org/wiki/File:Boris_Pasternak_1958_photo.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "platonov.webp",
+    "title": "Андрей Платонов",
+    "artist": "Неизвестный фотограф",
+    "date": "до 1951",
+    "source": "https://commons.wikimedia.org/wiki/File:Andrei_Platonov_1973.png",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "tvardovsky.webp",
+    "title": "Александр Твардовский",
+    "artist": "Неизвестный фотограф",
+    "date": "1941",
+    "source": "https://commons.wikimedia.org/wiki/File:Aleksandr_Tvardovsky_1941.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "paustovsky.webp",
+    "title": "Константин Паустовский",
+    "artist": "Неизвестный фотограф",
+    "date": "ок. 1915",
+    "source": "https://commons.wikimedia.org/wiki/File:Paustovsky.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "solzhenitsyn.webp",
+    "title": "Александр Солженицын",
+    "artist": "Bert Verhoeff / Anefo",
+    "date": "1974",
+    "source": "https://commons.wikimedia.org/wiki/File:Aleksandr_Solzhenitsyn_1974crop.jpg",
+    "license": "CC0",
+    "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "file": "shukshin.webp",
+    "title": "Василий Шукшин",
+    "artist": "Игорь Гневашев, mos.ru",
+    "date": "1972",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%A8%D1%83%D0%BA%D1%88%D0%B8%D0%BD_%281972%29.jpg",
+    "license": "CC BY 4.0",
+    "rightsUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "file": "rasputin.webp",
+    "title": "Валентин Распутин",
+    "artist": "Александр Стручков",
+    "date": "2011",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%82%D0%B8%D0%BD_%D0%A0%D0%B0%D1%81%D0%BF%D1%83%D1%82%D0%B8%D0%BD.jpg",
+    "license": "CC BY-SA 3.0",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "file": "astafyev.webp",
+    "title": "Виктор Астафьев",
+    "artist": "М. Подобед, почтовая марка",
+    "date": "2024",
+    "source": "https://commons.wikimedia.org/wiki/File:RUSMARKA-3255.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "brodsky.webp",
+    "title": "Иосиф Бродский",
+    "artist": "R. C. Croes / Anefo",
+    "date": "1988",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Brodsky_1988.jpg",
+    "license": "CC BY-SA 3.0 NL",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/"
+  },
+  {
+    "file": "vodolazkin.webp",
+    "title": "Евгений Водолазкин",
+    "artist": "Rodrigo Fernández",
+    "date": "2021",
+    "source": "https://commons.wikimedia.org/wiki/File:Vodolazkin%2C_Yevgeny_NF2021_03_28_fRF03.jpg",
+    "license": "CC BY-SA 4.0",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "tolstaya.webp",
+    "title": "Татьяна Толстая",
+    "artist": "Mark Nakoykher",
+    "date": "2017",
+    "source": "https://commons.wikimedia.org/wiki/File:01_Tatiana_Tolstaja.jpg",
+    "license": "CC BY-SA 4.0",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "plates/wander0.jpg",
+    "title": "На обложках · Странник над морем тумана",
+    "artist": "Каспар Давид Фридрих",
+    "date": "ок. 1817",
+    "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "plates/crime2.jpg",
+    "title": "На обложках · Раскольников",
+    "artist": "Пётр Боклевский",
+    "date": "1880-е",
+    "source": "https://commons.wikimedia.org/wiki/File:Boklevsky_Raskolnirov1.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "plates/wood7.jpg",
+    "title": "На обложках · Дорога во ржи",
+    "artist": "Иван Шишкин",
+    "date": "1866",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%B2%D0%BE_%D1%80%D0%B6%D0%B8_%28%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "plates/battle3.jpg",
+    "title": "На обложках · Бородинское сражение",
+    "artist": "Петер фон Гесс",
+    "date": "1843",
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_von_Hess_002.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "plates/lev1.jpg",
+    "title": "На обложках · Осенний день. Сокольники",
+    "artist": "Исаак Левитан",
+    "date": "1879",
+    "source": "https://commons.wikimedia.org/wiki/File:Levitan_Sokolniki_Autumn_1879.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "plates/wood8.jpg",
+    "title": "На обложках · Швейцарский пейзаж",
+    "artist": "Иван Шишкин",
+    "date": "1866",
+    "source": "https://commons.wikimedia.org/wiki/File:Swiss_Landscape_%28Shishkin%29.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "file": "plates/lev9.jpg",
+    "title": "На обложках · Берёзовая роща",
+    "artist": "Исаак Левитан",
+    "date": "1885–1889",
+    "source": "https://commons.wikimedia.org/wiki/File:1885-1889_Birkenhain.jpg",
+    "license": "Общественное достояние",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
 ]
